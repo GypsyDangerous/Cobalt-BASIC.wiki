@@ -17,7 +17,14 @@ print("the data you entered is: " + data)
 
 ## recursive factorial - single line function
 ```python
-def factorial(n) -> if n <= 1: 1 else: n*factorial(n)
+def factorial(n) -> if n <= 1: 1 else: n*factorial(n-1)
+```
+
+## anonymous functions and callback functions
+```python
+def func(n, callback) -> n*callback(n)
+
+print(func(10, (n) -> n**2))
 ```
 
 
